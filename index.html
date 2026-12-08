@@ -9,13 +9,14 @@
   <meta name="google-site-verification" content="gtvHXhKTCBvbZfg6qT0Z0_0LDyDZ99V_MT-faHnpi8I" />
 
   <!-- FAVICON -->
-<link rel="icon" type="image/png" href="https://malikservice.my.id/favicon.png">
-<link rel="apple-touch-icon" href="https://malikservice.my.id/favicon.png">
+  <link rel="icon" type="image/png" href="https://malikservice.my.id/favicon.png">
+  <link rel="apple-touch-icon" href="https://malikservice.my.id/favicon.png">
 
   <title>Malik Service | Solusi Servis Elektronik di Semarang</title>
   <meta name="description" content="Malik Service — layanan perbaikan HP, laptop, TV, dan elektronik rumah tangga di Semarang. Konsultasi gratis, garansi servis, sistem pemesanan online.">
   <meta name="keywords" content="servis laptop semarang, servis hp semarang, perbaikan tv, elektronik semarang, malik service">
   <link rel="canonical" href="https://malikservice.my.id/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta property="og:title" content="Malik Service | Solusi Servis Elektronik">
   <meta property="og:description" content="Layanan servis HP, laptop, TV, dan elektronik rumah tangga di Semarang.">
   <meta property="og:type" content="website">
@@ -87,6 +88,33 @@
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    /* Static article grid */
+    .static-card {
+      display:block;
+      padding:18px;
+      background:#fff;
+      border:1px solid #e8edf3;
+      border-radius:14px;
+      text-decoration:none;
+      color:#101828;
+      transition:.2s;
+    }
+    .static-card:hover {
+      border-color:#4f46e5;
+      transform:translateY(-2px);
+      box-shadow:0 6px 20px rgba(79,70,229,.08);
+    }
+    .static-card i {
+      color:#4f46e5;
+      margin-bottom:8px;
+      font-size:20px;
+    }
+    .static-card strong {
+      font-size:.92rem;
+      line-height:1.4;
+      display:block;
     }
   </style>
 </head>
@@ -170,9 +198,56 @@
           <h2 style="font-size:clamp(26px,3vw,36px);line-height:1.2;letter-spacing:-1px;margin-bottom:8px;">Artikel Terbaru</h2>
           <p style="color:#667085;font-size:14px;">Tips perawatan perangkat dari teknisi kami.</p>
         </div>
+
+        <!-- AdSense leaderboard -->
+        <div style="text-align:center; margin: 20px 0;">
+          <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7329937149040108" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
         <div id="artikelTerbaruList" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
           <p style="text-align:center;grid-column:1/-1;color:#667085;">Memuat artikel...</p>
         </div>
+
+        <!-- Artikel Statis (SEO content cluster) -->
+        <div style="margin-top:40px;">
+          <p style="color:#667085; font-size:0.9rem; margin-bottom:16px; font-weight:600; text-align:center;">Panduan Servis dari Teknisi:</p>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px;">
+            <a href="./artikel/hp-mati-total-penyebab-dan-solusi.html" class="static-card">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <strong>HP Mati Total</strong>
+            </a>
+            <a href="./artikel/laptop-lemot-padahal-spesifikasi-lumayan.html" class="static-card">
+              <i class="fa-solid fa-laptop"></i>
+              <strong>Laptop Lemot</strong>
+            </a>
+            <a href="./artikel/baterai-hp-cepat-habis-dan-menggembung.html" class="static-card">
+              <i class="fa-solid fa-battery-quarter"></i>
+              <strong>Baterai HP Menggembung</strong>
+            </a>
+            <a href="./artikel/mesin-cuci-tidak-bisa-muter.html" class="static-card">
+              <i class="fa-solid fa-soap"></i>
+              <strong>Mesin Cuci Tidak Muter</strong>
+            </a>
+            <a href="./artikel/kulkas-tidak-dingin-tapi-lampu-menyala.html" class="static-card">
+              <i class="fa-solid fa-snowflake"></i>
+              <strong>Kulkas Tidak Dingin</strong>
+            </a>
+            <a href="./artikel/cara-reset-hp-android-lupa-password.html" class="static-card">
+              <i class="fa-solid fa-key"></i>
+              <strong>Reset HP Lupa Password</strong>
+            </a>
+            <a href="./artikel/laptop-nyala-tapi-layar-hitam.html" class="static-card">
+              <i class="fa-solid fa-display"></i>
+              <strong>Laptop Layar Hitam</strong>
+            </a>
+            <a href="./artikel/cara-cek-kesehatan-baterai-laptop.html" class="static-card">
+              <i class="fa-solid fa-battery-half"></i>
+              <strong>Cek Baterai Laptop</strong>
+            </a>
+          </div>
+        </div>
+
         <div style="text-align:center;margin-top:32px;">
           <a href="./artikel.html" class="btn btn-primary" style="display:inline-flex;padding:14px 28px;text-decoration:none;">Lihat Semua Artikel <i class="fa-solid fa-arrow-right"></i></a>
         </div>
@@ -267,7 +342,7 @@
       }
 
       try {
-        // --- PERUBAHAN 1: AMBIL SEMUA IKLAN YANG AKTIF (TANPA LIMIT 1) ---
+        // --- AMBIL SEMUA IKLAN YANG AKTIF ---
         const { data: ads } = await supabaseClient.from('ads').select('*').eq('is_active', true).order('created_at', { ascending: false });
         
         if (ads && ads.length > 0) {
@@ -276,26 +351,25 @@
           
           container.classList.remove('hidden');
 
-          // Render semua iklan ke dalam track
-          track.innerHTML = ads.map(ad => `
-            <a href="${escapeHTML(ad.link_url || '#')}" target="_blank" rel="noopener" class="ads-slide">
-              <img src="${escapeHTML(ad.image_url)}" alt="Iklan ${escapeHTML(ad.title)}" onerror="this.src='https://via.placeholder.com/1000x200?text=Iklan'">
-            </a>
-          `).join('');
+          // Render semua iklan ke dalam track (pakai sanitizeURL untuk keamanan)
+          track.innerHTML = ads.map(ad => {
+            const safeLink = sanitizeURL(ad.link_url, '#');
+            const safeImg = sanitizeURL(ad.image_url, 'https://via.placeholder.com/1000x200?text=Iklan');
+            return `
+              <a href="${escapeHTML(safeLink)}" target="_blank" rel="noopener noreferrer" class="ads-slide">
+                <img src="${escapeHTML(safeImg)}" alt="Iklan ${escapeHTML(ad.title)}" onerror="this.src='https://via.placeholder.com/1000x200?text=Iklan'">
+              </a>
+            `;
+          }).join('');
 
-          // --- PERUBAHAN 2: JALANKAN LOGIKA SLIDER OTOMATIS JIKA IKLAN > 1 ---
+          // Slider otomatis jika iklan > 1
           if (ads.length > 1) {
             let currentSlide = 0;
             const totalSlides = ads.length;
-            
             setInterval(() => {
-              currentSlide++;
-              if (currentSlide >= totalSlides) {
-                currentSlide = 0; // Kembali ke awal
-              }
-              // Geser track ke kiri sesuai index
+              currentSlide = (currentSlide + 1) % totalSlides;
               track.style.transform = `translateX(-${currentSlide * 100}%)`;
-            }, 4000); // Ganti iklan setiap 4000ms (4 detik)
+            }, 4000);
           }
         }
 
@@ -306,13 +380,13 @@
           list.innerHTML = articles.map(a => {
             const safeTitle = escapeHTML(a.title || 'Tanpa Judul');
             const safeCat = escapeHTML(a.category || 'Tips Elektronik');
-            const safeImg = a.image_url ? escapeHTML(a.image_url) : 'https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&h=400&fit=crop';
+            const safeImg = sanitizeURL(a.image_url, 'https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&h=400&fit=crop');
             const cleanHtml = window.DOMPurify ? DOMPurify.sanitize(a.content || '', { USE_PROFILES: { html: false } }) : '';
             const tmp = document.createElement('div'); tmp.innerHTML = cleanHtml;
             const preview = (tmp.textContent || '').slice(0, 130);
             return `
               <article style="background:#fff;border:1px solid #e8edf3;border-radius:16px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;text-decoration:none;color:inherit;" onclick="window.location.href='./artikel.html?id=${encodeURIComponent(a.id)}'">
-                <img src="${safeImg}" alt="${safeTitle}" style="width:100%;height:170px;object-fit:cover;" onerror="this.src='https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&h=400&fit=crop'">
+                <img src="${escapeHTML(safeImg)}" alt="${safeTitle}" loading="lazy" style="width:100%;height:170px;object-fit:cover;" onerror="this.src='https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&h=400&fit=crop'">
                 <div style="padding:18px;display:flex;flex-direction:column;gap:6px;">
                   <small style="color:#4f46e5;font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.5px;">${safeCat}</small>
                   <h3 style="font-size:1rem;margin:0;line-height:1.4;">${safeTitle}</h3>

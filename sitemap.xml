@@ -1,13 +1,104 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://malikservice.my.id/</loc></url>
-  <url><loc>https://malikservice.my.id/artikel.html</loc></url>
-  <url><loc>https://malikservice.my.id/artikel/hp-mati-total-penyebab-dan-solusi.html</loc></url>
-  <url><loc>https://malikservice.my.id/artikel/laptop-lemot-padahal-spesifikasi-lumayan.html</loc></url>
-  <url><loc>https://malikservice.my.id/artikel/baterai-hp-cepat-habis-dan-menggembung.html</loc></url>
-  <url><loc>https://malikservice.my.id/about.html</loc></url>
-  <url><loc>https://malikservice.my.id/contact.html</loc></url>
-  <url><loc>https://malikservice.my.id/privacy-policy.html</loc></url>
-  <url><loc>https://malikservice.my.id/terms.html</loc></url>
-  <url><loc>https://malikservice.my.id/disclaimer.html</loc></url>
+  <!-- Halaman Utama -->
+  <url>
+    <loc>https://malikservice.my.id/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Halaman Artikel Index -->
+  <url>
+    <loc>https://malikservice.my.id/artikel.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Artikel: Smartphone -->
+  <url>
+    <loc>https://malikservice.my.id/artikel/hp-mati-total-penyebab-dan-solusi.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/artikel/baterai-hp-cepat-habis-dan-menggembung.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/artikel/cara-reset-hp-android-lupa-password.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Artikel: Laptop -->
+  <url>
+    <loc>https://malikservice.my.id/artikel/laptop-lemot-padahal-spesifikasi-lumayan.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/artikel/laptop-nyala-tapi-layar-hitam.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/artikel/cara-cek-kesehatan-baterai-laptop.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Artikel: Elektronik Rumah Tangga -->
+  <url>
+    <loc>https://malikservice.my.id/artikel/mesin-cuci-tidak-bisa-muter.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/artikel/kulkas-tidak-dingin-tapi-lampu-menyala.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Halaman Statis -->
+  <url>
+    <loc>https://malikservice.my.id/about.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/contact.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/privacy-policy.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/terms.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://malikservice.my.id/disclaimer.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
 </urlset>

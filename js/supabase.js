@@ -4,10 +4,10 @@ const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 // ==========================================
-// FUNGSI KEAMANAN (ANTI-XSS & URL GUARD)
+// SECURITY HELPERS
 // ==========================================
 function escapeHTML(str) {
-  if (!str) return "";
+  if (str === null || str === undefined) return "";
   return String(str).replace(/[&<>'"]/g, (tag) => ({
     "&": "&amp;",
     "<": "&lt;",
@@ -20,20 +20,24 @@ function escapeHTML(str) {
 function sanitizeURL(url, fallback = "") {
   if (!url || typeof url !== "string") return fallback;
   const trimmed = url.trim();
-  if (trimmed.startsWith("./") || trimmed.startsWith("/")) {
-    return trimmed;
-  }
+  if (!trimmed) return fallback;
+  if (/^(javascript|data|vbscript|file|blob):/i.test(trimmed)) return fallback;
+  if (trimmed.startsWith("./") || trimmed.startsWith("/") || trimmed.startsWith("../")) return trimmed;
   try {
     const parsed = new URL(trimmed);
-    if (parsed.protocol === "https:" || parsed.protocol === "http:") {
-      return parsed.href;
-    }
-  } catch (_) {
-    // URL tidak valid
-  }
+    if (parsed.protocol === "https:" || parsed.protocol === "http:") return parsed.href;
+  } catch (_) {}
   return fallback;
 }
 
+function safeNumber(n, fallback = 0) {
+  const num = Number(n);
+  return Number.isFinite(num) ? num : fallback;
+}
+
+// ==========================================
+// AUTH
+// ==========================================
 async function getSession() {
   const { data: { session } } = await supabaseClient.auth.getSession();
   return session;

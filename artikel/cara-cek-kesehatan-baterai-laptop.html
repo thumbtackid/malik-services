@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cara Cek Kesehatan Baterai Laptop Windows (Battery Report) | Malik Service</title>
+  <meta name="description" content="Cek kesehatan baterai laptop dengan Battery Report bawaan Windows, tanpa aplikasi. Lihat design capacity vs full charge capacity untuk tahu perlu ganti atau tidak.">
+  <link rel="canonical" href="https://malikservice.my.id/artikel/cara-cek-kesehatan-baterai-laptop.html">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7329937149040108" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Article","headline":"Cara Cek Kesehatan Baterai Laptop Windows (Battery Report)","author":{"@type":"Organization","name":"Malik Service"},"publisher":{"@type":"Organization","name":"Malik Service","logo":{"@type":"ImageObject","url":"https://malikservice.my.id/favicon.png"}},"datePublished":"2026-12-08","mainEntityOfPage":{"@type":"WebPage","@id":"https://malikservice.my.id/artikel/cara-cek-kesehatan-baterai-laptop.html"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"HowTo","name":"Cara Cek Kesehatan Baterai Laptop Windows","step":[
+    {"@type":"HowToStep","name":"Buka Command Prompt","text":"Klik Start, ketik 'cmd', klik kanan dan pilih Run as administrator."},
+    {"@type":"HowToStep","name":"Jalankan perintah","text":"Ketik 'powercfg /batteryreport' lalu Enter. Windows akan membuat file HTML berisi laporan."},
+    {"@type":"HowToStep","name":"Buka file laporan","text":"Buka file battery-report.html yang tersimpan di C:\\Windows\\System32 atau folder user. Cari bagian 'Design Capacity' dan 'Full Charge Capacity'."},
+    {"@type":"HowToStep","name":"Analisa hasil","text":"Bagi Full Charge Capacity dengan Design Capacity, kalikan 100. Hasil di bawah 60% berarti baterai sudah perlu diganti."}
+  ]}
+  </script>
+  <style>
+    .article-wrap { max-width: 820px; margin: 36px auto; padding: 28px; background: #fff; border-radius: 12px; border: 1px solid #e5e7eb; }
+    .article-wrap h1 { font-size: 1.85rem; line-height: 1.3; margin-bottom: 10px; }
+    .article-meta { font-size: 0.85rem; color: #6b7280; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e5e7eb; }
+    .article-wrap h2 { font-size: 1.25rem; margin: 22px 0 8px; }
+    .article-wrap p, .article-wrap li { font-size: 0.98rem; line-height: 1.8; color: #374151; margin-bottom: 12px; }
+    .article-wrap ul, .article-wrap ol { margin-left: 22px; margin-bottom: 16px; }
+    .article-wrap code { background: #f1f5f9; padding: 2px 8px; border-radius: 4px; font-size: 0.9rem; color: #4f46e5; font-weight: 600; }
+    .article-note { background: #eff6ff; border-left: 4px solid #4f46e5; padding: 14px 16px; border-radius: 8px; margin: 20px 0; }
+    .article-nav { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 20px; font-size: 0.9rem; flex-wrap: wrap; }
+    .article-nav a { color: #4f46e5; font-weight: 700; text-decoration: none; }
+    .ads-slot { text-align:center; margin: 24px 0; min-height:100px; }
+  </style>
+</head>
+<body>
+  <main class="article-wrap">
+    <div class="article-nav">
+      <a href="../index.html">&larr; Beranda</a>
+      <a href="../artikel.html">Semua Artikel &rarr;</a>
+    </div>
+
+    <h1>Cara Cek Kesehatan Baterai Laptop Windows (Tanpa Aplikasi)</h1>
+    <div class="article-meta">Malik Service &bull; Panduan Laptop &bull; Desember 2026</div>
+
+    <p>Baterai laptop yang sudah dipakai 2–3 tahun biasanya mulai melemah. Tidak perlu aplikasi tambahan — Windows punya fitur bawaan <strong>Battery Report</strong> yang bisa menunjukkan kesehatan baterai dengan akurat. Berikut caranya.</p>
+
+    <div class="ads-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7329937149040108" data-ad-slot="1234567892" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <h2>Langkah 1: Buka Command Prompt (Admin)</h2>
+    <p>Klik Start → ketik <code>cmd</code> → klik kanan pada "Command Prompt" → pilih <strong>Run as administrator</strong>.</p>
+
+    <h2>Langkah 2: Jalankan Perintah Battery Report</h2>
+    <p>Ketik perintah berikut lalu tekan Enter:</p>
+    <p><code>powercfg /batteryreport</code></p>
+    <p>Tunggu 2–3 detik. Windows akan menampilkan lokasi file laporan, biasanya di:</p>
+    <p><code>C:\Windows\System32\battery-report.html</code></p>
+    <p>Atau di folder user Anda:</p>
+    <p><code>C:\Users\[NamaAnda]\battery-report.html</code></p>
+
+    <h2>Langkah 3: Buka File HTML</h2>
+    <p>Double-click file <code>battery-report.html</code>. Akan terbuka di browser. Scroll ke bagian atas, cari tabel <strong>"Installed batteries"</strong>. Perhatikan dua angka:</p>
+    <ul>
+      <li><strong>DESIGN CAPACITY</strong> = kapasitas baterai saat masih baru (mWh)</li>
+      <li><strong>FULL CHARGE CAPACITY</strong> = kapasitas maksimum yang bisa diisi sekarang (mWh)</li>
+    </ul>
+
+    <h2>Langkah 4: Hitung Kesehatan Baterai</h2>
+    <p>Rumus:</p>
+    <p><code>Kesehatan (%) = (Full Charge Capacity ÷ Design Capacity) × 100</code></p>
+    <p>Contoh: Design 45.000 mWh, Full Charge 32.000 mWh → 32000/45000 = 71% → baterai masih 71% sehat.</p>
+
+    <h2>Kategori Hasil</h2>
+    <ul>
+      <li><strong>80–100%</strong> — Baterai sehat, tidak perlu diganti</li>
+      <li><strong>60–79%</strong> — Mulai melemah, masih bisa dipakai tapi waspada</li>
+      <li><strong>40–59%</strong> — Sudah lemah, sebaiknya ganti dalam 1–2 bulan</li>
+      <li><strong>&lt; 40%</strong> — Baterai sudah drop, wajib ganti</li>
+    </ul>
+
+    <div class="article-note">
+      <strong>Tips:</strong> Untuk hasil paling akurat, lakukan cek saat laptop diisi daya 100% atau baru saja dilepas dari charger. Baterai yang sudah menggembung (bodi laptop menonjol) harus SEGERA diganti karena berisiko terbakar.
+    </div>
+
+    <p>Butuh ganti baterai laptop? Hubungi <a href="../contact.html">Malik Service</a> untuk penggantian baterai original di Semarang.</p>
+
+    <h2>Baca Juga</h2>
+    <ul style="list-style:none; padding:0;">
+      <li><a href="laptop-nyala-tapi-layar-hitam.html" style="color:#4f46e5; font-weight:600;">→ Laptop Nyala Tapi Layar Hitam</a></li>
+      <li><a href="laptop-lemot-padahal-spesifikasi-lumayan.html" style="color:#4f46e5; font-weight:600;">→ Laptop Lemot Padahal Spesifikasi Lumayan</a></li>
+      <li><a href="baterai-hp-cepat-habis-dan-menggembung.html" style="color:#4f46e5; font-weight:600;">→ Baterai HP Cepat Habis & Menggembung</a></li>
+    </ul>
+  </main>
+</body>
+</html>

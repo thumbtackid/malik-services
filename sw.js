@@ -1,4 +1,4 @@
-const CACHE_NAME = "malik-service-v22";
+const CACHE_NAME = "malik-service-v23";
 
 const ASSETS_TO_CACHE = [
   "./",
