@@ -3,17 +3,64 @@ const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 
 const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-async function getSession() { const { data: { session } } = await supabaseClient.auth.getSession(); return session; }
-async function logout() { await supabaseClient.auth.signOut(); window.location.href = "./index.html"; }
+// ==========================================
+// FUNGSI KEAMANAN (ANTI-XSS & URL GUARD)
+// ==========================================
+function escapeHTML(str) {
+  if (!str) return "";
+  return String(str).replace(/[&<>'"]/g, (tag) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    "'": "&#39;",
+    '"': "&quot;"
+  }[tag] || tag));
+}
+
+function sanitizeURL(url, fallback = "") {
+  if (!url || typeof url !== "string") return fallback;
+  const trimmed = url.trim();
+  if (trimmed.startsWith("./") || trimmed.startsWith("/")) {
+    return trimmed;
+  }
+  try {
+    const parsed = new URL(trimmed);
+    if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+      return parsed.href;
+    }
+  } catch (_) {
+    // URL tidak valid
+  }
+  return fallback;
+}
+
+async function getSession() {
+  const { data: { session } } = await supabaseClient.auth.getSession();
+  return session;
+}
+
+async function logout() {
+  await supabaseClient.auth.signOut();
+  window.location.href = "./index.html";
+}
 
 async function isAdmin(userId) {
-  const { data } = await supabaseClient.from("profiles").select("role").eq("id", userId).single();
+  if (!userId) return false;
+  const { data, error } = await supabaseClient
+    .from("profiles")
+    .select("role")
+    .eq("id", userId)
+    .single();
+  if (error) return false;
   return data?.role === "admin";
 }
 
 async function requireAuth() {
   const session = await getSession();
-  if (!session) { window.location.href = "./login.html"; return null; }
+  if (!session) {
+    window.location.href = "./login.html";
+    return null;
+  }
   return session;
 }
 
@@ -21,31 +68,29 @@ async function requireAdmin() {
   const session = await requireAuth();
   if (!session) return null;
   const admin = await isAdmin(session.user.id);
-  if (!admin) { window.location.href = "./dashboard.html"; return null; }
+  if (!admin) {
+    window.location.href = "./dashboard.html";
+    return null;
+  }
   return session;
 }
 
 async function loadLogo() {
-  const { data } = await supabaseClient.from('settings').select('logo_url, nama_web').eq('id', 1).single();
-  if(data) {
-    document.querySelectorAll('.brand-logo').forEach(img => { if(data.logo_url) img.src = data.logo_url; });
-    document.querySelectorAll('.brand-text').forEach(el => el.textContent = data.nama_web || 'Malik Service');
+  const { data } = await supabaseClient
+    .from("settings")
+    .select("logo_url, nama_web")
+    .eq("id", 1)
+    .single();
+
+  if (data) {
+    const safeLogo = sanitizeURL(data.logo_url, "");
+    document.querySelectorAll(".brand-logo").forEach((img) => {
+      if (safeLogo) img.src = safeLogo;
+    });
+    document.querySelectorAll(".brand-text").forEach((el) => {
+      el.textContent = data.nama_web || "Malik Service";
+    });
   }
 }
-document.addEventListener("DOMContentLoaded", loadLogo);
 
-// ==========================================
-// FUNGSI KEAMANAN (ANTI-XSS)
-// ==========================================
-function escapeHTML(str) {
-  if (!str) return '';
-  return String(str).replace(/[&<>'"]/g, 
-    tag => ({
-        '&': '&amp;',
-        '<': '&lt;',
-        '>': '&gt;',
-        "'": '&#39;',
-        '"': '&quot;'
-      }[tag] || tag)
-  );
-}
+document.addEventListener("DOMContentLoaded", loadLogo);
