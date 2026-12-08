@@ -12,40 +12,59 @@
   <link rel="icon" type="image/png" href="https://malikservice.my.id/favicon.png">
   <link rel="apple-touch-icon" href="https://malikservice.my.id/favicon.png">
 
-  <title>Malik Service | Solusi Servis Elektronik di Semarang</title>
-  <meta name="description" content="Malik Service — layanan perbaikan HP, laptop, TV, dan elektronik rumah tangga di Semarang. Konsultasi gratis, garansi servis, sistem pemesanan online.">
-  <meta name="keywords" content="servis laptop semarang, servis hp semarang, perbaikan tv, elektronik semarang, malik service">
+  <!-- SEO OPTIMIZATION (LOCAL SEO) -->
+  <title>Malik Service | Servis HP, Laptop & Elektronik Semarang</title>
+  <meta name="description" content="Malik Service — layanan perbaikan HP, laptop, mesin cuci, dan elektronik rumah tangga di Mijen, Semarang. Konsultasi gratis, garansi servis 7 hari, transparansi biaya.">
+  <meta name="keywords" content="servis laptop semarang, servis hp mijen, perbaikan mesin cuci semarang, servis tv semarang, malik service">
   <link rel="canonical" href="https://malikservice.my.id/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta property="og:title" content="Malik Service | Solusi Servis Elektronik">
-  <meta property="og:description" content="Layanan servis HP, laptop, TV, dan elektronik rumah tangga di Semarang.">
+  
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="Malik Service | Solusi Servis Elektronik Semarang">
+  <meta property="og:description" content="Layanan servis HP, laptop, TV, dan elektronik rumah tangga di Semarang. Konsultasi gratis, garansi 7 hari.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://malikservice.my.id/">
   <meta property="og:image" content="https://malikservice.my.id/favicon.png">
 
+  <!-- GOOGLE ADSENSE -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7329937149040108" crossorigin="anonymous"></script>
   
-  <!-- SCHEMA.ORG UNTUK GOOGLE (PENDIRI DITAMBAHKAN) -->
+  <!-- SCHEMA.ORG (LOCAL BUSINESS) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Malik Service",
-    "description": "Layanan perbaikan elektronik di Semarang",
+    "image": "https://malikservice.my.id/favicon.png",
+    "description": "Layanan perbaikan elektronik (HP, Laptop, TV, Mesin Cuci) di Semarang.",
     "url": "https://malikservice.my.id",
     "telephone": "+6285713087659",
+    "priceRange": "Rp 50.000 - Rp 1.000.000",
     "founder": {
       "@type": "Person",
       "name": "Farhan Fadhlurrahman",
-      "birthDate": "1998-02-17",
       "jobTitle": "Founder & Vibe Coder"
     },
     "address": { 
       "@type": "PostalAddress", 
-      "addressLocality": "Semarang", 
-      "addressRegion": "Jawa Tengah", 
+      "addressLocality": "Mijen", 
+      "addressRegion": "Semarang", 
       "addressCountry": "ID" 
-    }
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ]
   }
   </script>
 
@@ -60,62 +79,26 @@
   <style>
     .brand small { display:block; color:#98a2b3; font-size:9px; letter-spacing:1.6px; line-height:1.2; font-weight:700; }
     
-    /* CSS UNTUK SLIDER IKLAN OTOMATIS */
-    .ads-slider-container {
-      margin-top: 32px;
-      max-width: 1000px;
-      margin-left: auto;
-      margin-right: auto;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 4px 12px rgba(0,0,0,.1);
-      position: relative;
-      background: #fff;
-    }
-    .ads-slider-track {
-      display: flex;
-      transition: transform 0.5s ease-in-out;
-      width: 100%;
-    }
-    .ads-slide {
-      min-width: 100%;
-      width: 100%;
-      height: 200px;
-      display: block;
-    }
-    .ads-slide img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    /* CSS SLIDER IKLAN */
+    .ads-slider-container { margin-top: 32px; max-width: 1000px; margin-left: auto; margin-right: auto; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,.1); position: relative; background: #fff; }
+    .ads-slider-track { display: flex; transition: transform 0.5s ease-in-out; width: 100%; }
+    .ads-slide { min-width: 100%; width: 100%; height: 200px; display: block; }
+    .ads-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    /* Static article grid */
-    .static-card {
-      display:block;
-      padding:18px;
-      background:#fff;
-      border:1px solid #e8edf3;
-      border-radius:14px;
-      text-decoration:none;
-      color:#101828;
-      transition:.2s;
-    }
-    .static-card:hover {
-      border-color:#4f46e5;
-      transform:translateY(-2px);
-      box-shadow:0 6px 20px rgba(79,70,229,.08);
-    }
-    .static-card i {
-      color:#4f46e5;
-      margin-bottom:8px;
-      font-size:20px;
-    }
-    .static-card strong {
-      font-size:.92rem;
-      line-height:1.4;
-      display:block;
-    }
+    /* CSS STATIC ARTIKEL */
+    .static-card { display:block; padding:18px; background:#fff; border:1px solid #e8edf3; border-radius:14px; text-decoration:none; color:#101828; transition:.2s; }
+    .static-card:hover { border-color:#4f46e5; transform:translateY(-2px); box-shadow:0 6px 20px rgba(79,70,229,.08); }
+    .static-card i { color:#4f46e5; margin-bottom:8px; font-size:20px; }
+    .static-card strong { font-size:.92rem; line-height:1.4; display:block; }
+
+    /* CSS FAQ ACCORDION */
+    details { background: #fff; border: 1px solid #e8edf3; border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
+    summary { padding: 18px 20px; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; align-items: center; list-style: none; color: #101828; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '\002B'; font-size: 20px; color: #667085; }
+    details[open] summary::after { content: '\2212'; color: #4f46e5; }
+    details[open] summary { border-bottom: 1px solid #e8edf3; color: #4f46e5; }
+    .faq-content { padding: 16px 20px; font-size: 0.95rem; color: #475467; line-height: 1.7; background: #f8fafc; }
   </style>
 </head>
 <body>
@@ -134,64 +117,106 @@
         <a href="./contact.html" style="color:#667085;text-decoration:none;font-weight:600;">Kontak</a>
       </div>
       <div class="nav-actions" style="display:flex;gap:10px;">
-        <a href="./login.html" class="btn btn-light" id="btnLoginNav">Masuk</a>
-        <a href="./dashboard.html" class="btn btn-primary hidden" id="btnDashboardNav">Dashboard</a>
-        <button class="btn btn-light hidden" id="btnLogoutNav">Keluar</button>
+        <a href="https://wa.me/6285713087659?text=Halo%20Malik%20Service,%20saya%20ingin%20konsultasi%20servis." target="_blank" class="btn btn-primary" style="display:flex;align-items:center;gap:8px;"><i class="fa-brands fa-whatsapp"></i> Hubungi Kami</a>
       </div>
     </div>
   </nav>
 
   <main>
+    <!-- HERO SECTION -->
     <section class="hero" id="beranda" style="padding:60px 20px; background:linear-gradient(135deg,#e0e7ff,#f3e8ff);">
       <div class="container" style="max-width:1160px;margin:auto;">
         <div style="text-align:center;max-width:700px;margin:auto;">
           <h1 style="font-size:clamp(28px,4vw,48px);line-height:1.15;letter-spacing:-1.5px;margin-bottom:16px;">Perangkat Bermasalah? <span style="color:#4f46e5;">Kami Bantu</span> Solusinya.</h1>
-          <p style="color:#475467;font-size:15px;line-height:1.8;margin-bottom:24px;">Layanan perbaikan HP, laptop, komputer, TV, dan elektronik rumah tangga di Semarang. Konsultasi gratis, garansi servis 7 hari, dan pemesanan online yang mudah.</p>
-          <a href="./login.html" class="btn btn-primary" style="display:inline-block;padding:14px 28px;text-decoration:none;">Mulai Pesan <i class="fa-solid fa-arrow-right"></i></a>
+          <p style="color:#475467;font-size:15px;line-height:1.8;margin-bottom:24px;">Layanan perbaikan HP, laptop, komputer, TV, dan elektronik rumah tangga di Mijen, Semarang. Konsultasi gratis, transparansi biaya, dan garansi servis 7 hari.</p>
+          
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <a href="https://wa.me/6285713087659?text=Halo%20Malik%20Service,%20perangkat%20saya%20rusak.%20Bisa%20bantu%20cek%20estimasi%20biayanya?" target="_blank" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:8px;padding:14px 28px;text-decoration:none;">
+              <i class="fa-brands fa-whatsapp" style="font-size:1.2rem;"></i> Konsultasi Gratis
+            </a>
+            <a href="#layanan" class="btn btn-outline" style="display:inline-flex;align-items:center;gap:8px;padding:14px 28px;text-decoration:none;background:#fff;">
+              Lihat Layanan <i class="fa-solid fa-arrow-down"></i>
+            </a>
+          </div>
         </div>
 
-        <!-- SLIDER IKLAN DINAMIS -->
         <div id="bannerIklanContainer" class="ads-slider-container hidden">
-          <div class="ads-slider-track" id="adsSliderTrack">
-            <!-- Iklan akan dimuat di sini oleh JavaScript -->
+          <div class="ads-slider-track" id="adsSliderTrack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA KERJA SECTION (BARU) -->
+    <section class="section" style="padding:50px 20px; background:#fff; border-bottom:1px solid #e8edf3;">
+      <div class="container" style="max-width:1160px;margin:auto;">
+        <div style="text-align:center;margin-bottom:40px;">
+          <h2 style="font-size:24px; font-weight:800; color:#101828;">4 Langkah Mudah Perbaikan</h2>
+          <p style="color:#667085;font-size:14px;">Proses servis yang transparan dan tanpa ribet.</p>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:20px; text-align:center;">
+          <div>
+            <div style="width:60px;height:60px;background:#eef2ff;color:#4f46e5;border-radius:50%;display:grid;place-items:center;font-size:24px;margin:0 auto 16px;"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3 style="font-size:16px;margin-bottom:8px;">1. Konsultasi</h3>
+            <p style="font-size:13px;color:#667085;">Chat kami via WA, ceritakan keluhan perangkat Anda.</p>
+          </div>
+          <div>
+            <div style="width:60px;height:60px;background:#eef2ff;color:#4f46e5;border-radius:50%;display:grid;place-items:center;font-size:24px;margin:0 auto 16px;"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <h3 style="font-size:16px;margin-bottom:8px;">2. Estimasi Biaya</h3>
+            <p style="font-size:13px;color:#667085;">Kami berikan estimasi biaya di muka sebelum dikerjakan.</p>
+          </div>
+          <div>
+            <div style="width:60px;height:60px;background:#eef2ff;color:#4f46e5;border-radius:50%;display:grid;place-items:center;font-size:24px;margin:0 auto 16px;"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3 style="font-size:16px;margin-bottom:8px;">3. Pengerjaan</h3>
+            <p style="font-size:13px;color:#667085;">Teknisi ahli kami memperbaiki perangkat Anda dengan teliti.</p>
+          </div>
+          <div>
+            <div style="width:60px;height:60px;background:#eef2ff;color:#4f46e5;border-radius:50%;display:grid;place-items:center;font-size:24px;margin:0 auto 16px;"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3 style="font-size:16px;margin-bottom:8px;">4. Garansi 7 Hari</h3>
+            <p style="font-size:13px;color:#667085;">Perangkat siap dipakai, dilindungi garansi 7 hari.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="layanan" style="padding:70px 20px;">
+    <!-- LAYANAN SECTION -->
+    <section class="section" id="layanan" style="padding:70px 20px; background:#f8fafc;">
       <div class="container" style="max-width:1160px;margin:auto;">
         <div style="text-align:center;margin-bottom:40px;">
           <p style="color:#4f46e5;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;">Layanan Kami</p>
-          <h2 style="font-size:clamp(26px,3vw,36px);line-height:1.2;letter-spacing:-1px;margin-bottom:12px;">Satu Tempat untuk Berbagai Kebutuhan Servis</h2>
+          <h2 style="font-size:clamp(26px,3vw,36px);line-height:1.2;letter-spacing:-1px;margin-bottom:12px;">Satu Tempat untuk Berbagai Servis</h2>
           <p style="color:#667085;font-size:14px;">Pilih kategori perangkat dan konsultasikan kerusakan yang Anda alami.</p>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:17px;">
           <article class="service-card" style="padding:25px 22px;border:1px solid #e8edf3;border-radius:19px;background:#fff;">
             <div style="width:52px;height:52px;border-radius:15px;background:#eef2ff;color:#4f46e5;display:grid;place-items:center;font-size:21px;margin-bottom:18px;"><i class="fa-solid fa-mobile-screen-button"></i></div>
-            <h3 style="font-size:15px;margin-bottom:7px;">HP & Tablet</h3>
-            <p style="font-size:12px;color:#667085;line-height:1.8;">Layar, baterai, konektor charger, software, dan pemeriksaan kerusakan.</p>
+            <h3 style="font-size:16px;margin-bottom:7px;">HP & Tablet</h3>
+            <p style="font-size:13px;color:#667085;line-height:1.8;margin-bottom:12px;">Layar, baterai, konektor charger, software, dan pemeriksaan kerusakan.</p>
+            <span style="font-size:12px;font-weight:700;color:#10b981;">Mulai dari Rp 50.000</span>
           </article>
           <article class="service-card" style="padding:25px 22px;border:1px solid #e8edf3;border-radius:19px;background:#fff;">
             <div style="width:52px;height:52px;border-radius:15px;background:#eef2ff;color:#4f46e5;display:grid;place-items:center;font-size:21px;margin-bottom:18px;"><i class="fa-solid fa-laptop"></i></div>
-            <h3 style="font-size:15px;margin-bottom:7px;">Laptop & Komputer</h3>
-            <p style="font-size:12px;color:#667085;line-height:1.8;">Instalasi sistem, upgrade, perawatan, troubleshooting, dan perbaikan.</p>
+            <h3 style="font-size:16px;margin-bottom:7px;">Laptop & Komputer</h3>
+            <p style="font-size:13px;color:#667085;line-height:1.8;margin-bottom:12px;">Instalasi sistem, upgrade RAM/SSD, perawatan, dan troubleshooting.</p>
+            <span style="font-size:12px;font-weight:700;color:#10b981;">Mulai dari Rp 75.000</span>
           </article>
           <article class="service-card" style="padding:25px 22px;border:1px solid #e8edf3;border-radius:19px;background:#fff;">
             <div style="width:52px;height:52px;border-radius:15px;background:#eef2ff;color:#4f46e5;display:grid;place-items:center;font-size:21px;margin-bottom:18px;"><i class="fa-solid fa-tv"></i></div>
-            <h3 style="font-size:15px;margin-bottom:7px;">TV & Audio</h3>
-            <p style="font-size:12px;color:#667085;line-height:1.8;">Pemeriksaan TV, speaker, perangkat audio, dan komponen pendukung.</p>
+            <h3 style="font-size:16px;margin-bottom:7px;">TV & Audio</h3>
+            <p style="font-size:13px;color:#667085;line-height:1.8;margin-bottom:12px;">Pemeriksaan TV layar blank, speaker, perangkat audio, dan komponen.</p>
+            <span style="font-size:12px;font-weight:700;color:#10b981;">Cek Kerusakan Gratis</span>
           </article>
           <article class="service-card" style="padding:25px 22px;border:1px solid #e8edf3;border-radius:19px;background:#fff;">
             <div style="width:52px;height:52px;border-radius:15px;background:#eef2ff;color:#4f46e5;display:grid;place-items:center;font-size:21px;margin-bottom:18px;"><i class="fa-solid fa-house"></i></div>
-            <h3 style="font-size:15px;margin-bottom:7px;">Elektronik Rumah</h3>
-            <p style="font-size:12px;color:#667085;line-height:1.8;">Konsultasi perbaikan mesin cuci, kulkas, dispenser, dan perangkat lainnya.</p>
+            <h3 style="font-size:16px;margin-bottom:7px;">Elektronik Rumah</h3>
+            <p style="font-size:13px;color:#667085;line-height:1.8;margin-bottom:12px;">Konsultasi perbaikan mesin cuci, kulkas, dispenser, dan lainnya.</p>
+            <span style="font-size:12px;font-weight:700;color:#10b981;">Tersedia Home Visit</span>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="artikel" style="background:#f8fafc;padding:70px 20px;border-top:1px solid #e8edf3;">
+    <!-- ARTIKEL SECTION -->
+    <section class="section" id="artikel" style="background:#fff;padding:70px 20px;border-top:1px solid #e8edf3;">
       <div class="container" style="max-width:1160px;margin:auto;">
         <div style="text-align:center;margin-bottom:32px;">
           <p style="color:#4f46e5;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;">Info & Tips</p>
@@ -200,19 +225,44 @@
         </div>
 
         <!-- AdSense leaderboard -->
-        <div style="text-align:center; margin: 20px 0;">
+        <div style="text-align:center; margin: 20px 0; background:#f8fafc; padding:10px; border-radius:8px; border:1px dashed #cbd5e1;">
           <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7329937149040108" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
           <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
         </div>
 
+        <!-- FALLBACK ARTIKEL (Tampil jika Supabase lambat/gagal) -->
         <div id="artikelTerbaruList" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
-          <p style="text-align:center;grid-column:1/-1;color:#667085;">Memuat artikel...</p>
+          <!-- Static Fallback Cards -->
+          <article style="background:#fff;border:1px solid #e8edf3;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;">
+            <div style="height:170px;background:#e2e8f0;display:grid;place-items:center;"><i class="fa-solid fa-screwdriver-wrench" style="font-size:40px;color:#94a3b8;"></i></div>
+            <div style="padding:18px;">
+              <small style="color:#4f46e5;font-weight:700;font-size:10px;text-transform:uppercase;">Panduan Laptop</small>
+              <h3 style="font-size:1rem;margin:6px 0;line-height:1.4;">Laptop Lemot Padahal Spesifikasi Lumayan?</h3>
+              <a href="./artikel/laptop-lemot-padahal-spesifikasi-lumayan.html" style="color:#4f46e5;font-size:13px;font-weight:600;text-decoration:none;">Baca Selengkapnya →</a>
+            </div>
+          </article>
+          <article style="background:#fff;border:1px solid #e8edf3;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;">
+            <div style="height:170px;background:#e2e8f0;display:grid;place-items:center;"><i class="fa-solid fa-mobile-screen" style="font-size:40px;color:#94a3b8;"></i></div>
+            <div style="padding:18px;">
+              <small style="color:#4f46e5;font-weight:700;font-size:10px;text-transform:uppercase;">Panduan HP</small>
+              <h3 style="font-size:1rem;margin:6px 0;line-height:1.4;">HP Mati Total: Penyebab Umum dan Cara Cek</h3>
+              <a href="./artikel/hp-mati-total-penyebab-dan-solusi.html" style="color:#4f46e5;font-size:13px;font-weight:600;text-decoration:none;">Baca Selengkapnya →</a>
+            </div>
+          </article>
+          <article style="background:#fff;border:1px solid #e8edf3;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;">
+            <div style="height:170px;background:#e2e8f0;display:grid;place-items:center;"><i class="fa-solid fa-battery-quarter" style="font-size:40px;color:#94a3b8;"></i></div>
+            <div style="padding:18px;">
+              <small style="color:#4f46e5;font-weight:700;font-size:10px;text-transform:uppercase;">Info Baterai</small>
+              <h3 style="font-size:1rem;margin:6px 0;line-height:1.4;">Baterai HP Cepat Habis dan Menggembung</h3>
+              <a href="./artikel/baterai-hp-cepat-habis-dan-menggembung.html" style="color:#4f46e5;font-size:13px;font-weight:600;text-decoration:none;">Baca Selengkapnya →</a>
+            </div>
+          </article>
         </div>
 
         <!-- Artikel Statis (SEO content cluster) -->
-        <div style="margin-top:40px;">
-          <p style="color:#667085; font-size:0.9rem; margin-bottom:16px; font-weight:600; text-align:center;">Panduan Servis dari Teknisi:</p>
-          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px;">
+        <div style="margin-top:40px; background:#f8fafc; padding:24px; border-radius:16px; border:1px solid #e8edf3;">
+          <p style="color:#101828; font-size:1rem; margin-bottom:16px; font-weight:800; text-align:center;">Panduan Servis dari Teknisi:</p>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px;">
             <a href="./artikel/hp-mati-total-penyebab-dan-solusi.html" class="static-card">
               <i class="fa-solid fa-mobile-screen-button"></i>
               <strong>HP Mati Total</strong>
@@ -227,7 +277,7 @@
             </a>
             <a href="./artikel/mesin-cuci-tidak-bisa-muter.html" class="static-card">
               <i class="fa-solid fa-soap"></i>
-              <strong>Mesin Cuci Tidak Muter</strong>
+              <strong>Mesin Cuci Mati</strong>
             </a>
             <a href="./artikel/kulkas-tidak-dingin-tapi-lampu-menyala.html" class="static-card">
               <i class="fa-solid fa-snowflake"></i>
@@ -249,43 +299,78 @@
         </div>
 
         <div style="text-align:center;margin-top:32px;">
-          <a href="./artikel.html" class="btn btn-primary" style="display:inline-flex;padding:14px 28px;text-decoration:none;">Lihat Semua Artikel <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="./artikel.html" class="btn btn-outline" style="display:inline-flex;padding:12px 24px;text-decoration:none;">Lihat Semua Artikel <i class="fa-solid fa-arrow-right"></i></a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="tentang" style="padding:70px 20px;">
-      <div class="container" style="max-width:1160px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;">
-        <div style="min-height:300px;border-radius:20px;background:linear-gradient(145deg,#e8eaff,#f4eaff);display:grid;place-items:center;">
-          <i class="fa-solid fa-gears" style="font-size:100px;color:#4f46e5;"></i>
+    <!-- FAQ SECTION (BARU) -->
+    <section class="section" style="padding:70px 20px; background:#fff; border-top:1px solid #e8edf3;">
+      <div class="container" style="max-width:800px;margin:auto;">
+        <div style="text-align:center;margin-bottom:40px;">
+          <h2 style="font-size:clamp(26px,3vw,36px);line-height:1.2;letter-spacing:-1px;margin-bottom:12px;">Tanya Jawab (FAQ)</h2>
+          <p style="color:#667085;font-size:14px;">Pertanyaan yang sering diajukan pelanggan Malik Service.</p>
+        </div>
+        
+        <details>
+          <summary>Apakah ada biaya pengecekan jika batal servis?</summary>
+          <div class="faq-content">Untuk pengecekan ringan di toko, biasanya <strong>gratis</strong>. Jika perangkat dibongkar dan memakan waktu lama, kami akan infokan biaya jasa cek di awal. Kami selalu transparan sebelum pengerjaan.</div>
+        </details>
+        <details>
+          <summary>Bagaimana cara klaim garansi servis 7 hari?</summary>
+          <div class="faq-content">Simpan nota servis Anda. Jika terjadi kerusakan yang sama dalam 7 hari, bawa perangkat dan nota ke toko kami. Garansi tidak berlaku jika ada kerusakan baru akibat terjatuh atau terkena air.</div>
+        </details>
+        <details>
+          <summary>Apakah Malik Service menyediakan layanan panggilan (Home Visit)?</summary>
+          <div class="faq-content">Ya. Untuk perangkat berukuran besar seperti mesin cuci, kulkas, atau TV, kami menyediakan layanan antar-jemput atau kunjungan ke rumah (area Semarang dan sekitarnya). Hubungi WA kami untuk info biaya transportasi.</div>
+        </details>
+        <details>
+          <summary>Berapa lama waktu pengerjaan servis?</summary>
+          <div class="faq-content">Tergantung tingkat kerusakan dan ketersediaan sparepart. Untuk ganti LCD HP atau instalasi ulang laptop biasanya 1-2 hari. Untuk kerusakan mesin (motherboard/mesin cuci) bisa 3-5 hari.</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- TENTANG & KONTAK SECTION -->
+    <section class="section" id="tentang" style="padding:70px 20px; background:#f8fafc; border-top:1px solid #e8edf3;">
+      <div class="container" style="max-width:1160px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:40px;align-items:center;">
+        <div style="border-radius:20px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,.05);">
+          <img src="https://images.unsplash.com/photo-1597733336794-12d05021d510?w=800&q=80" alt="Perbaikan Elektronik" style="width:100%; height:100%; object-fit:cover; display:block;">
         </div>
         <div>
-          <p style="color:#4f46e5;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;">Tentang Kami</p>
-          <h2 style="font-size:32px;line-height:1.2;letter-spacing:-1px;margin:10px 0 16px;">Perbaikan dengan Komunikasi yang Jelas.</h2>
-          <p style="color:#667085;font-size:13px;line-height:1.9;margin-bottom:20px;">Malik Service hadir sebagai layanan perbaikan perangkat elektronik di Semarang. Kami mengutamakan transparansi biaya, estimasi di muka, dan garansi servis untuk kepuasan Anda.</p>
-          <a href="./about.html" class="btn btn-outline" style="display:inline-block;padding:12px 24px;text-decoration:none;">Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-      </div>
-    </section>
+          <p style="color:#4f46e5;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;">Lokasi & Kontak</p>
+          <h2 style="font-size:32px;line-height:1.2;letter-spacing:-1px;margin:10px 0 16px;">Siap Melayani Anda di Semarang.</h2>
+          
+          <div style="margin-bottom:20px;">
+            <p style="display:flex; align-items:start; gap:12px; margin-bottom:12px; color:#475467;">
+              <i class="fa-solid fa-location-dot" style="color:#4f46e5; margin-top:4px;"></i>
+              <span><strong>Alamat:</strong><br>Mijen, Semarang, Jawa Tengah</span>
+            </p>
+            <p style="display:flex; align-items:start; gap:12px; margin-bottom:12px; color:#475467;">
+              <i class="fa-regular fa-clock" style="color:#4f46e5; margin-top:4px;"></i>
+              <span><strong>Jam Buka:</strong><br>Senin – Sabtu: 08.00 – 20.00 WIB<br>Minggu: 09.00 – 17.00 WIB</span>
+            </p>
+          </div>
 
-    <section class="section" id="kontak" style="padding:70px 20px;background:linear-gradient(120deg,#171b3b,#39328b);color:#fff;">
-      <div class="container" style="max-width:1000px;margin:auto;text-align:center;">
-        <h2 style="font-size:30px;line-height:1.2;margin-bottom:12px;">Ceritakan masalah perangkat Anda.</h2>
-        <p style="font-size:14px;color:#d0d5ff;max-width:560px;margin:0 auto 24px;">Hubungi kami untuk konsultasi awal, informasi layanan, dan pertanyaan mengenai ketersediaan sparepart.</p>
-        <a href="https://wa.me/6285713087659" target="_blank" rel="noopener" class="btn btn-primary" style="display:inline-flex;padding:14px 28px;text-decoration:none;"><i class="fa-brands fa-whatsapp"></i> Chat WhatsApp</a>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="https://maps.app.goo.gl/your-maps-link-here" target="_blank" class="btn btn-outline" style="display:inline-flex;padding:10px 20px;text-decoration:none; background:#fff;"><i class="fa-solid fa-map-location-dot"></i> Buka di Google Maps</a>
+            <a href="https://wa.me/6285713087659" target="_blank" class="btn btn-primary" style="display:inline-flex;padding:10px 20px;text-decoration:none;"><i class="fa-brands fa-whatsapp"></i> Chat Sekarang</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer" style="background:#101828;color:#d0d5dd;padding:48px 20px 22px;">
     <div class="container" style="max-width:1160px;margin:auto;">
-      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:35px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));gap:40px;padding-bottom:35px;">
         <div>
           <a href="./index.html" class="brand" style="display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;">
             <div style="width:40px;height:40px;background:#4f46e5;color:#fff;border-radius:10px;display:grid;place-items:center;"><i class="fa-solid fa-screwdriver-wrench"></i></div>
             <span>Malik Service<small style="color:#98a2b3;display:block;font-size:9px;">REPAIR • CARE • SOLUTIONS</small></span>
           </a>
-          <p style="margin-top:16px;max-width:330px;line-height:1.9;font-size:12px;color:#98a2b3;">Layanan konsultasi dan perbaikan berbagai perangkat elektronik di Semarang dan sekitarnya.</p>
+          <p style="margin-top:16px;max-width:330px;line-height:1.9;font-size:12px;color:#98a2b3;">Layanan konsultasi dan perbaikan berbagai perangkat elektronik di Semarang dan sekitarnya. Transparan, jujur, dan bergaransi.</p>
         </div>
         <div>
           <h4 style="color:#fff;font-size:13px;margin-bottom:14px;">Navigasi</h4>
@@ -303,8 +388,8 @@
           <h4 style="color:#fff;font-size:13px;margin-bottom:14px;">Hubungi Kami</h4>
           <div style="display:grid;gap:9px;font-size:12px;">
             <a href="https://wa.me/6285713087659" style="color:#98a2b3;text-decoration:none;"><i class="fa-brands fa-whatsapp"></i> 0857-1308-7659</a>
-            <a href="mailto:thumbtackid@gmail.com" style="color:#98a2b3;text-decoration:none;"><i class="fa-regular fa-envelope"></i> thumbtackid@gmail.com</a>
-            <span style="color:#98a2b3;">Semarang, Jawa Tengah</span>
+            <a href="mailto:cs@malikservice.my.id" style="color:#98a2b3;text-decoration:none;"><i class="fa-regular fa-envelope"></i> cs@malikservice.my.id</a>
+            <span style="color:#98a2b3;"><i class="fa-solid fa-location-dot"></i> Mijen, Semarang</span>
           </div>
         </div>
       </div>
@@ -316,9 +401,9 @@
   </footer>
 
   <!-- Cookie Consent -->
-  <div id="cookieBanner" class="cookie-banner" style="display:none;">
-    <div>Situs ini menggunakan cookie untuk analitik dan iklan (Google AdSense). Dengan melanjutkan, Anda menyetujui <a href="./privacy-policy.html">Kebijakan Privasi</a> kami.</div>
-    <button onclick="document.getElementById('cookieBanner').style.display='none'; localStorage.setItem('cookieAccepted','1')">Setuju</button>
+  <div id="cookieBanner" class="cookie-banner" style="display:none; position:fixed; bottom:0; left:0; right:0; background:#101828; color:#fff; padding:16px 20px; z-index:9999; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+    <div style="font-size:13px;">Situs ini menggunakan cookie untuk analitik dan iklan (Google AdSense). Dengan melanjutkan, Anda menyetujui <a href="./privacy-policy.html" style="color:#a5b4fc;">Kebijakan Privasi</a> kami.</div>
+    <button onclick="document.getElementById('cookieBanner').style.display='none'; localStorage.setItem('cookieAccepted','1')" class="btn btn-primary" style="padding:8px 16px; font-size:13px; background:#4f46e5; border:none; color:#fff; border-radius:8px; cursor:pointer;">Setuju</button>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -326,23 +411,24 @@
   <script>
     // Cookie consent
     if (!localStorage.getItem('cookieAccepted')) {
-      document.getElementById('cookieBanner').style.display = 'flex';
+      const banner = document.getElementById('cookieBanner');
+      banner.style.display = 'flex';
     }
 
     (async () => {
       const session = await getSession();
-      const btnLogin = document.getElementById("btnLoginNav");
-      const btnDash  = document.getElementById("btnDashboardNav");
-      const btnOut   = document.getElementById("btnLogoutNav");
+      const navActions = document.querySelector('.nav-actions');
+      
+      // Jika user login, ubah tombol di navbar
       if (session) {
-        btnLogin?.classList.add("hidden");
-        btnDash?.classList.remove("hidden");
-        btnOut?.classList.remove("hidden");
-        btnOut?.addEventListener("click", logout);
+        navActions.innerHTML = `
+          <a href="./dashboard.html" class="btn btn-primary">Dashboard</a>
+          <button class="btn btn-outline" onclick="logout()">Keluar</button>
+        `;
       }
 
       try {
-        // --- AMBIL SEMUA IKLAN YANG AKTIF ---
+        // --- LOAD IKLAN DINAMIS ---
         const { data: ads } = await supabaseClient.from('ads').select('*').eq('is_active', true).order('created_at', { ascending: false });
         
         if (ads && ads.length > 0) {
@@ -351,7 +437,6 @@
           
           container.classList.remove('hidden');
 
-          // Render semua iklan ke dalam track (pakai sanitizeURL untuk keamanan)
           track.innerHTML = ads.map(ad => {
             const safeLink = sanitizeURL(ad.link_url, '#');
             const safeImg = sanitizeURL(ad.image_url, 'https://via.placeholder.com/1000x200?text=Iklan');
@@ -362,7 +447,6 @@
             `;
           }).join('');
 
-          // Slider otomatis jika iklan > 1
           if (ads.length > 1) {
             let currentSlide = 0;
             const totalSlides = ads.length;
@@ -373,9 +457,11 @@
           }
         }
 
-        // --- MEMUAT ARTIKEL TERBARU ---
-        const { data: articles } = await supabaseClient.from('articles').select('id, title, content, image_url, category, created_at').order('created_at', { ascending: false }).limit(4);
+        // --- LOAD ARTIKEL TERBARU (MENGGANTIKAN FALLBACK STATIS) ---
+        const { data: articles } = await supabaseClient.from('articles').select('id, title, content, image_url, category, created_at').order('created_at', { ascending: false }).limit(3);
         const list = document.getElementById('artikelTerbaruList');
+        
+        // Hanya ganti konten jika data artikel dari Supabase berhasil ditarik
         if (articles && articles.length > 0) {
           list.innerHTML = articles.map(a => {
             const safeTitle = escapeHTML(a.title || 'Tanpa Judul');
@@ -383,7 +469,8 @@
             const safeImg = sanitizeURL(a.image_url, 'https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&h=400&fit=crop');
             const cleanHtml = window.DOMPurify ? DOMPurify.sanitize(a.content || '', { USE_PROFILES: { html: false } }) : '';
             const tmp = document.createElement('div'); tmp.innerHTML = cleanHtml;
-            const preview = (tmp.textContent || '').slice(0, 130);
+            const preview = (tmp.textContent || '').slice(0, 110);
+            
             return `
               <article style="background:#fff;border:1px solid #e8edf3;border-radius:16px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;text-decoration:none;color:inherit;" onclick="window.location.href='./artikel.html?id=${encodeURIComponent(a.id)}'">
                 <img src="${escapeHTML(safeImg)}" alt="${safeTitle}" loading="lazy" style="width:100%;height:170px;object-fit:cover;" onerror="this.src='https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&h=400&fit=crop'">
@@ -395,12 +482,12 @@
               </article>
             `;
           }).join('');
-        } else {
-          list.innerHTML = '<p style="text-align:center;grid-column:1/-1;color:#667085;">Belum ada artikel.</p>';
         }
+        // Jika artikel kosong atau error, biarkan HTML statis fallback tetap tampil.
+        
       } catch (err) {
-        console.warn('Info:', err.message);
-        document.getElementById('artikelTerbaruList').innerHTML = '<p style="text-align:center;grid-column:1/-1;color:#667085;">Gagal memuat artikel.</p>';
+        console.warn('Gagal memuat konten dinamis:', err.message);
+        // Tidak perlu mengganti innerHTML, karena fallback statis sudah ada di HTML.
       }
     })();
   </script>
