@@ -117,8 +117,14 @@
         <a href="#tentang" style="color:#667085;text-decoration:none;font-weight:600;">Tentang</a>
         <a href="./contact.html" style="color:#667085;text-decoration:none;font-weight:600;">Kontak</a>
       </div>
-      <div class="nav-actions" style="display:flex;gap:10px;">
-        <a href="https://wa.me/6285713087659?text=Halo%20Malik%20Service,%20saya%20ingin%20konsultasi%20servis." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display:flex;align-items:center;gap:8px;"><i class="fa-brands fa-whatsapp"></i> Hubungi Kami</a>
+      <div class="nav-actions" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+        <!-- Tombol Login tampil sebagai default untuk pengunjung yang belum masuk -->
+        <a href="./login.html" class="btn btn-outline" id="navLoginBtn" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
+          <i class="fa-solid fa-right-to-bracket"></i> Login
+        </a>
+        <a href="https://wa.me/6285713087659?text=Halo%20Malik%20Service,%20saya%20ingin%20konsultasi%20servis." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
+          <i class="fa-brands fa-whatsapp"></i> Hubungi Kami
+        </a>
       </div>
     </div>
   </nav>
@@ -303,7 +309,7 @@
             </a>
             <a href="./artikel/pc-komputer-harian-tips-memilih-dan-merawat.html" class="static-card">
             <i class="fa-solid fa-display"></i>
-            <strong>Tips Memilih Komputer Harian<strong>
+            <strong>Tips Memilih Komputer Harian</strong>
           </a>
           </div>
         </div>
@@ -426,14 +432,32 @@
     }
 
     (async () => {
-      const session = typeof getSession === 'function' ? await getSession() : null;
       const navActions = document.querySelector('.nav-actions');
 
-      if (session && navActions) {
-        navActions.innerHTML = `
-          <a href="./dashboard.html" class="btn btn-primary">Dashboard</a>
-          <button class="btn btn-outline" onclick="logout()">Keluar</button>
-        `;
+      // Periksa sesi secara terpisah agar kegagalan autentikasi
+      // tidak menghentikan pemuatan iklan dan artikel.
+      try {
+        const session = typeof getSession === 'function'
+          ? await getSession()
+          : null;
+
+        if (navActions && session) {
+          navActions.innerHTML = `
+            <a href="./dashboard.html" class="btn btn-primary" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
+              <i class="fa-solid fa-gauge"></i> Dashboard
+            </a>
+            <button type="button" class="btn btn-outline" onclick="logout()" style="display:flex;align-items:center;gap:8px;">
+              <i class="fa-solid fa-right-from-bracket"></i> Keluar
+            </button>
+            <a href="https://wa.me/6285713087659?text=Halo%20Malik%20Service,%20saya%20ingin%20konsultasi%20servis." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display:flex;align-items:center;gap:8px;text-decoration:none;">
+              <i class="fa-brands fa-whatsapp"></i> Hubungi Kami
+            </a>
+          `;
+        }
+        // Jika belum login, tautan Login dari HTML tetap tampil.
+      } catch (authError) {
+        console.error('Gagal memeriksa sesi login:', authError);
+        // Jika pemeriksaan sesi gagal, tombol Login tetap tersedia.
       }
 
       try {
