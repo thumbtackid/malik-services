@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Artikel & Tips • Malik Service</title>
-  <meta name="description" content="Kumpulan artikel dan tips seputar perawatan laptop, HP, mesin cuci, kulkas, dan servis elektronik dari teknisi Malik Service Semarang.">
+  <title>Artikel &amp; Tips • Malik Service</title>
+  <meta name="description" content="Kumpulan artikel dan tips seputar perawatan laptop, komputer, HP, mesin cuci, kulkas, dan servis elektronik dari teknisi Malik Service Semarang.">
   <link rel="canonical" href="https://malikservice.my.id/artikel.html">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7329937149040108" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -76,20 +76,31 @@
         <p style="text-align:center;color:#667085; padding: 40px;"><i class="fa-solid fa-spinner fa-spin"></i> Memuat artikel...</p>
       </div>
 
-      <!-- AdSense: In-feed -->
+      <!-- AdSense: Display Ads -->
       <div class="ads-slot">
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7329937149040108" data-ad-slot="1234567890" data-ad-format="fluid" data-ad-layout-key="-fb+5w+4e-db+86"></ins>
+        <!-- Display Ads -->
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-7329937149040108"
+             data-ad-slot="7150089945"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
       </div>
 
       <!-- ARTIKEL STATIS (SEO / AdSense content) -->
       <section style="margin-top: 40px;">
         <h2 style="font-size: 1.5rem; margin-bottom: 8px; padding-left: 12px; border-left: 4px solid #4f46e5;">Panduan Servis dari Teknisi</h2>
-        <p style="color:#667085; margin-bottom: 20px; padding-left: 16px;">Artikel lengkap seputar perawatan & perbaikan perangkat elektronik rumah tangga.</p>
+        <p style="color:#667085; margin-bottom: 20px; padding-left: 16px;">Artikel lengkap seputar perawatan &amp; perbaikan perangkat elektronik rumah tangga.</p>
         <div class="static-grid">
+          <a href="./artikel/pc-komputer-harian-tips-memilih-dan-merawat.html" class="static-card">
+            <i class="fa-solid fa-desktop"></i>
+            <h3>Tips Memilih &amp; Merawat Perangkat Komputer Harian</h3>
+            <p>Panduan spesifikasi, SSD, batas daya, dan perawatan PC.</p>
+          </a>
           <a href="./artikel/hp-mati-total-penyebab-dan-solusi.html" class="static-card">
             <i class="fa-solid fa-mobile-screen-button"></i>
-            <h3>HP Mati Total: Penyebab & Cara Mengeceknya</h3>
+            <h3>HP Mati Total: Penyebab &amp; Cara Mengeceknya</h3>
             <p>Panduan lengkap sebelum bawa HP ke tempat servis.</p>
           </a>
           <a href="./artikel/laptop-lemot-padahal-spesifikasi-lumayan.html" class="static-card">
@@ -99,7 +110,7 @@
           </a>
           <a href="./artikel/baterai-hp-cepat-habis-dan-menggembung.html" class="static-card">
             <i class="fa-solid fa-battery-quarter"></i>
-            <h3>Baterai HP Cepat Habis & Menggembung</h3>
+            <h3>Baterai HP Cepat Habis &amp; Menggembung</h3>
             <p>Kapan waktu tepat ganti baterai HP.</p>
           </a>
           <a href="./artikel/mesin-cuci-tidak-bisa-muter.html" class="static-card">
@@ -138,13 +149,18 @@
       </div>
       <!-- AdSense sidebar -->
       <div class="widget" style="padding: 12px;">
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7329937149040108" data-ad-slot="1234567891" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-7329937149040108"
+             data-ad-slot="7150089945"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
       </div>
       <div class="widget" style="background:#4f46e5;color:#fff;text-align:center; border: none;">
         <h3 style="border-bottom:none;color:#fff; margin-bottom: 8px;">Butuh Bantuan?</h3>
         <p style="font-size:14px;opacity:.9;margin-bottom:20px; line-height: 1.6;">Konsultasikan masalah perangkat dengan teknisi kami.</p>
-        <a href="https://wa.me/6285713087659" style="background:#fff;color:#4f46e5;padding:12px;border-radius:8px;font-weight:700;display:block;text-decoration:none; border: none;">Chat WhatsApp</a>
+        <a href="https://wa.me/6285713087659" target="_blank" rel="noopener noreferrer" style="background:#fff;color:#4f46e5;padding:12px;border-radius:8px;font-weight:700;display:block;text-decoration:none; border: none;">Chat WhatsApp</a>
       </div>
     </aside>
   </div>
@@ -187,8 +203,6 @@
         }
 
         document.title = (mainArt.title || 'Artikel') + ' • Malik Service';
-        const canonical = document.querySelector('link[rel="canonical"]');
-        if (canonical && idTerpilih) canonical.href = 'https://malikservice.my.id/artikel.html?id=' + encodeURIComponent(idTerpilih);
 
         const imgUrl = sanitizeURL(mainArt.image_url, FALLBACK);
         const date = new Date(mainArt.created_at).toLocaleDateString('id-ID', { year: 'numeric', month: 'long', day: 'numeric' });
